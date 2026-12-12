@@ -1,70 +1,224 @@
 <!DOCTYPE html>
 <html lang="de">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pushana - 5 Bereiche des Wissens</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pushana – eine interdisziplinäre Forschungsreihe zu fünf Wissensbereichen von Tobias Wolfelsperger.">
+  <title>Pushana – Fünf Bereiche des Wissens</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b1020;
+      --surface: #141c30;
+      --text: #f0f0f0;
+      --muted: #b7bdca;
+      --gold: #f2cf66;
+      --border: #343e53;
+    }
 
-<style>
+    * { box-sizing: border-box; }
 
-body {
-    background-color: #0b1020;
-    color: #f0f0f0;
-    font-family: Georgia, serif;
-    max-width: 1100px;
-    margin: auto;
-    padding: 20px;
-    line-height: 1.7;
-}
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Georgia, serif;
+      line-height: 1.7;
+    }
 
-nav {
-    text-align: center;
-    margin-bottom: 20px;
-}
+    a { color: var(--gold); }
+    a:hover, a:focus-visible { color: #fff; }
 
-nav a {
-    color: gold;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px;
-}
+    .container {
+      width: min(1080px, calc(100% - 2rem));
+      margin: 0 auto;
+    }
 
-nav a:hover {
-    color: white;
-}
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .35rem 1.2rem;
+      padding: 1.2rem 0;
+      border-bottom: 1px solid var(--border);
+    }
 
-h1 {
-    text-align: center;
-    color: gold;
-    font-size: 3em;
-}
+    nav a { text-decoration: none; font-weight: bold; }
 
-h2 {
-    color: gold;
-}
+    header {
+      padding: clamp(3rem, 8vw, 6rem) 0 3rem;
+      text-align: center;
+    }
 
-.hero {
-    text-align: center;
-}
+    header h1 {
+      margin: 0;
+      color: var(--gold);
+      font-size: clamp(2.7rem, 8vw, 5rem);
+      letter-spacing: .08em;
+      line-height: 1.1;
+    }
 
-.hero img {
-    width: 100%;
-    max-width: 700px;
-    border-radius: 12px;
-    box-shadow: 0px 0px 25px rgba(255,215,0,0.4);
-}
+    header p {
+      max-width: 720px;
+      margin: 1.2rem auto;
+      color: var(--muted);
+      font-size: 1.2rem;
+    }
 
-hr {
-    border: 1px solid #444;
-}
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .8rem;
+      margin-top: 1.8rem;
+    }
 
-.footer {
-    text-align: center;
-    color: #999;
-    margin-top: 40px;
-}
+    .button {
+      display: inline-block;
+      padding: .65rem 1rem;
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      color: var(--gold);
+      text-decoration: none;
+    }
 
-</style>
+    .button.primary { background: var(--gold); color: #171717; }
 
-</head
+    main { padding-bottom: 3rem; }
+
+    section { margin: 2rem 0; }
+
+    h2 { color: var(--gold); line-height: 1.3; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      padding: 1.2rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+
+    .card h3 { margin-top: 0; color: var(--gold); }
+    .card p { margin-bottom: 0; color: var(--muted); }
+
+    .publication-list { padding-left: 1.25rem; }
+    .publication-list li { margin: .8rem 0; }
+
+    footer {
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav aria-label="Hauptnavigation">
+      <a href="index.html" aria-current="page">Startseite</a>
+      <a href="pushana.html">Die Pushana-Reihe</a>
+      <a href="books.html">Bücher &amp; Veröffentlichungen</a>
+      <a href="rbsd.html">RBS-D</a>
+      <a href="about.html">Autor</a>
+      <a href="contact.html">Kontakt</a>
+    </nav>
+
+    <header>
+      <h1>PUSHANA</h1>
+      <p><strong>Fünf Bereiche des Wissens</strong><br>
+        Eine interdisziplinäre Forschungsreihe von Tobias Wolfelsperger zu Struktur, Wandel und wiederkehrenden Organisationsprinzipien.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="pushana.html">Die Reihe entdecken</a>
+        <a class="button" href="books.html">Veröffentlichungen ansehen</a>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="about-title">
+        <h2 id="about-title">Über Pushana</h2>
+        <p>
+          Pushana untersucht historische, kulturelle, gesellschaftliche und geologische Fragestellungen
+          aus einer gemeinsamen tetravalenten Perspektive. Die Arbeiten sind als interdisziplinäre
+          Hypothesen und Forschungsansätze angelegt. Im Mittelpunkt steht die Frage, wie Strukturen
+          entstehen, stabil bleiben und sich verändern.
+        </p>
+        <p>
+          Die fünf Bände behandeln unterschiedliche Wissensbereiche. Zusammen bilden sie ein
+          Forschungsprogramm, dessen strukturelle Fragestellungen auch in die Entwicklung der
+          <a href="rbsd.html">Resonance-Based Subspace Dynamics (RBS-D)</a> einfließen.
+        </p>
+      </section>
+
+      <section aria-labelledby="volumes-title">
+        <h2 id="volumes-title">Die fünf Bereiche</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Pushana I · Geologie</h3>
+            <p>
+              <a href="https://doi.org/10.5281/zenodo.23615795" target="_blank" rel="noopener noreferrer">
+                Fünf Bereiche des Wissens, Teil 1: Die Sintflut und die chemisch-geologische Verweichlichung von Gesteinsformationen
+              </a>
+            </p>
+            <p>
+              Die beiden PHLO-Veröffentlichungen gehören als ergänzende Arbeiten zu Pushana I:
+              <a href="https://doi.org/10.5281/zenodo.21676892" target="_blank" rel="noopener noreferrer">PHLO – deutsch</a>
+              und
+              <a href="https://doi.org/10.5281/zenodo.21678119" target="_blank" rel="noopener noreferrer">PHLO – English</a>.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Pushana II · Cheopspyramide</h3>
+            <p>Geometrische, historische und strukturelle Arbeitshypothesen zur Großen Pyramide von Gizeh.</p>
+          </article>
+          <article class="card">
+            <h3>Pushana III · Ägyptische Kultur</h3>
+            <p>Untersuchung kultureller Organisation und gesellschaftlicher Strukturen im alten Ägypten.</p>
+          </article>
+          <article class="card">
+            <h3>Pushana IV</h3>
+            <p>In Entwicklung. Thema und Titel sind noch offen.</p>
+          </article>
+          <article class="card">
+            <h3>Pushana V</h3>
+            <p>In Entwicklung. Thema und Titel sind noch offen.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="publications-title">
+        <h2 id="publications-title">Ausgewählte Veröffentlichungen</h2>
+        <p>Die beiden PHLO-Arbeiten sind ergänzende Veröffentlichungen zu Pushana I und werden hier gemeinsam mit dem Band aufgeführt.</p>
+        <ul class="publication-list">
+          <li><a href="https://doi.org/10.5281/zenodo.23615795" target="_blank" rel="noopener noreferrer">Pushana I: Die Sintflut und die chemisch-geologische Verweichlichung von Gesteinsformationen</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.21676892" target="_blank" rel="noopener noreferrer">PHLO – Einführung in ein tetravalentes Mehrzonensystem zur Erklärung von Flutdynamik und Gesteinsverweichlichung (deutsch)</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.21678119" target="_blank" rel="noopener noreferrer">Planetary Hydro-Litho-Oscillation: A Multi-Zone Framework for Plasma-Driven Hydrological and Lithochemical Coupling (English)</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.24688767" target="_blank" rel="noopener noreferrer">Biologische Funktionsprinzipien und die Cheopspyramide</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.24158392" target="_blank" rel="noopener noreferrer">Die Cheops-Pyramide als planetare kosmische Strukturkarte</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.23726027" target="_blank" rel="noopener noreferrer">Kornkreise 2026</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.23690247" target="_blank" rel="noopener noreferrer">RBS-D Publication No. 31: Stress Test 1.0 with Four Null Models</a></li>
+        </ul>
+        <p><a class="button" href="books.html#pushana-werkstruktur">Zur vollständigen Publikationsübersicht</a></p>
+      </section>
+
+      <section aria-labelledby="profile-title">
+        <h2 id="profile-title">Autor &amp; Forschungsprofile</h2>
+        <p>
+          <a href="about.html">Tobias Wolfelsperger</a> · unabhängiger Forscher und Autor, Passau
+        </p>
+        <p>
+          <a href="https://orcid.org/0009-0005-3248-4542" target="_blank" rel="noopener noreferrer">ORCID-Profil: 0009-0005-3248-4542</a>
+          · <a href="contact.html">Kontakt</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>© Tobias Wolfelsperger · <a href="contact.html">Kontakt</a></footer>
+  </div>
+</body>
+</html>
